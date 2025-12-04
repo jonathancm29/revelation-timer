@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contador regresivo para revelar una imagen especial">
+    <title>Revelación Especial - Contador Regresivo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Countdown Section -->
+        <div id="countdown-section" class="countdown-section">
+            <div class="glow-orb"></div>
+            <h1 class="title">Ya casii amorcito...</h1>
+            <p class="subtitle">Algo increíble está por llegar... 1829</p>
+
+            <div class="countdown-grid">
+                <div class="time-unit">
+                    <div class="time-value" id="days">00</div>
+                    <div class="time-label">Días</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="hours">00</div>
+                    <div class="time-label">Horas</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="minutes">00</div>
+                    <div class="time-label">Minutos</div>
+                </div>
+                <div class="separator">:</div>
+                <div class="time-unit">
+                    <div class="time-value" id="seconds">00</div>
+                    <div class="time-label">Segundos</div>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+        </div>
+
+        <!-- Reveal Section -->
+        <div id="reveal-section" class="reveal-section hidden">
+            <div class="reveal-animation">
+                <h1 class="reveal-title">¡Ha Llegado el Momento!</h1>
+                <div class="image-container">
+                    <img id="revealed-image" src="qr.png" alt="Imagen revelada" class="revealed-image">
+                </div>
+                <p class="reveal-message">Gracias por tu paciencia</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
